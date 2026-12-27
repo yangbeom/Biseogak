@@ -33,9 +33,11 @@ aside,.picker{display:flex;flex-direction:column;padding:20px 10px;color:#f5eedb
 aside>*{padding:5px 12px}
 aside small:last-of-type ~ *{padding-inline:18px 0;font-size:.85rem}
 aside details{margin:0}
-aside summary{list-style-position:outside}
-aside summary::marker{color:#bde7d6;font-size:.75em}
-aside details span{display:block;margin:10px 0 0 18px}
+aside summary{display:block;position:relative;list-style:none}
+aside summary::-webkit-details-marker{display:none}
+aside summary::before{content:"";position:absolute;left:-16px;top:50%;width:6px;height:6px;border:solid #bde7d6;border-width:0 2px 2px 0;transform:translateY(-50%) rotate(-45deg)}
+aside details[open] summary::before{transform:translateY(-65%) rotate(45deg)}
+aside details span{display:block;margin-top:10px;padding-left:24px}
 aside small,.picker small{color:#bfccda;font-size:.78rem}
 aside small:not(:first-child){margin-top:20px}
 aside b,.picker input:checked+label{background:#344e5c;border-radius:8px;color:#bde7d6}
