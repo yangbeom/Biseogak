@@ -31,6 +31,7 @@ h1 span{color:var(--red)}
 .desk{display:grid;grid-template-columns:18% 24% minmax(0,1fr);background:var(--card)}
 aside,.picker{display:flex;flex-direction:column;padding:20px 10px;color:#f5eedb;font-size:.92rem;background:#18263d}
 aside>*{padding:5px 12px}
+aside small:last-of-type ~ span{padding-right:0;font-size:.85rem}
 aside small,.picker small{color:#bfccda;font-size:.78rem}
 aside small:not(:first-child){margin-top:20px}
 aside b,.picker input:checked+label{background:#344e5c;border-radius:8px;color:#bde7d6}
