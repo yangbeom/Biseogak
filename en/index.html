@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biseogak · A Markdown notebook for iPhone, iPad and Mac</title>
+<meta name="description" content="Write notes, edit tables and draw diagrams in your own Markdown files on iPhone, iPad and Mac.">
+<link rel="alternate" hreflang="ko" href="../index.html">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><nav aria-label="Main navigation">
+<a class="brand" href="index.html"><img src="../icon.png" alt="" width="38" height="38">Biseogak</a>
+<a href="#features">Features</a><a href="support.html">Guide</a>
+<a class="language" href="../index.html" hreflang="ko" lang="ko">한국어</a>
+</nav></header>
+<main>
+<section class="hero">
+<div class="intro">
+<p class="platform">iPhone <span>·</span> iPad <span>·</span> Mac</p>
+<h1>A library for your thoughts<span>.</span></h1>
+<p>From a quick note to a finished essay.<br>Write in Biseogak and keep your own Markdown files.</p>
+<a class="button" href="#demo">Explore the notebook <span aria-hidden="true">↓</span></a>
+</div>
+<div class="landscape"></div>
+</section>
+<section id="demo" aria-label="Sample notebook">
+<div class="window">
+<div class="bar"><i></i><i></i><i></i><strong>Biseogak</strong></div>
+<div class="desk">
+<aside aria-hidden="true">
+<small>Library</small>
+<b>All notes</b><span>Recent notes</span>
+<small>Folders</small>
+<span>Travel journal</span><span>Projects</span>
+<small>Tags</small>
+<span># walks</span><span># writing</span>
+</aside>
+<div class="picker" role="group" aria-label="Choose a sample note">
+<input type="radio" name="note" id="a" checked><label for="a">Gyeongju<small>By the pond at dusk</small></label>
+<input type="radio" name="note" id="b"><label for="b">Packing<small>Tickets and essentials</small></label>
+<input type="radio" name="note" id="c"><label for="c">Writing<small>From idea to publication</small></label>
+</div>
+<div class="paper" aria-live="polite">
+<article class="a">
+<h2>Gyeongju</h2>
+<p>At dusk, I stopped beside the pond.<br>As the breeze settled, a second roof appeared on the water.</p>
+<img src="../pond.svg" width="720" height="260" alt="A small pavilion beside a pond at sunset">
+<small>Donggung Palace and Wolji Pond</small>
+<div>#travel/gyeongju　#walks</div>
+</article>
+<article class="b">
+<h2>Packing</h2>
+<p>Travel light today. Everything needs to fit in one backpack.</p>
+<h3>Before I leave</h3>
+<label><input type="checkbox" checked> Book a train ticket</label>
+<label><input type="checkbox"> Charge the camera</label>
+<label><input type="checkbox"> Pack a pocket notebook</label>
+<table><thead><tr><th>Time</th><th>Plan</th></tr></thead>
+<tbody><tr><td>10:30</td><td>Arrive at Gyeongju Station</td></tr><tr><td>17:00</td><td>Walk around the pond</td></tr></tbody></table>
+<div>#travel/gyeongju　#packing</div>
+</article>
+<article class="c">
+<h2>Writing</h2>
+<p>Turn my travel notes into an essay.</p>
+<figure aria-label="Writing flowchart"><b>Idea</b> ↓ <b>Write a draft</b> ↓ <b>Edit and publish</b></figure>
+<details><summary>View Mermaid source</summary>
+<pre>flowchart TD
+A[Idea] --> B[Write a draft]
+B --> C[Edit and publish]</pre></details>
+<div>#writing</div>
+</article>
+</div>
+</div>
+</div>
+<p class="hint">Select any of the three notes to explore this interactive demo.</p>
+</section>
+<section id="features">
+<h2>Take notes your way</h2>
+<div class="columns">
+<section><strong aria-hidden="true">Aa</strong><h3>Format as you write</h3><p>See headings and emphasis as you type. Edit table cells in place and check off finished tasks.</p></section>
+<section><strong aria-hidden="true">A → B</strong><h3>Illustrate your ideas</h3><p>Add captions to photos or sketch a flowchart with Mermaid. Select a diagram to edit its source.</p></section>
+<section><strong aria-hidden="true">#</strong><h3>Find your notes</h3><p>Organize notes with folders and tags, then search their contents. On Mac, choose a folder as your library.</p></section>
+</div>
+</section>
+<section class="end"><img src="../icon.png" width="78" height="78" alt="">
+<h2>Biseogak</h2>
+<p>Write Markdown on your device. No account required.<br>Requires iOS 17, iPadOS 17 or macOS 14 or later.</p>
+<a href="support.html">Write your first note →</a></section>
+</main>
+<footer><span>Biseogak 0.1.0</span><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a></footer>
+</body>
+</html>

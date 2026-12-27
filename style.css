@@ -90,3 +90,34 @@ h1{font-size:clamp(1.75rem,8vw,3rem)}#demo{margin-top:-76px}
 .paper article+article{margin-top:3rem}
 @media(max-width:900px){.desk{display:block}}
 }
+
+/* Language navigation */
+.language {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:38px;
+  padding:4px 15px;
+  border:1px solid var(--jade);
+  border-radius:24px;
+  color:var(--jade);
+  white-space:nowrap;
+}
+.language:hover,.language:focus-visible {
+  color:var(--bg);
+  background:var(--jade);
+  text-decoration:none;
+}
+html:lang(en) body {word-break:normal}
+html:lang(en) h1 {letter-spacing:-.04em;text-wrap:balance}
+@media(max-width:480px) {
+  nav {width:94%;gap:10px;padding:16px 0}
+  .language {padding:4px 10px}
+  .intro h1+p,.end p {text-wrap:balance}
+}
+@media(max-width:370px) {
+  nav {gap:8px;font-size:.78rem}
+  .brand {font-size:1.05rem;gap:4px}
+  .brand img {width:24px;height:24px}
+  .language {padding:3px 8px}
+}
